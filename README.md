@@ -1,20 +1,20 @@
 # Hello, I'm zephan (`Zephan3s1116`)
 
-### Systems & Software Engineer | Cybersecurity & Cryptography • Python • FastAPI • C++ • AI
+### Systems & Software Engineer | AI & Cybersecurity • Python • FastAPI • C++
 
-I'm a systems and software engineer passionate about **resilient back-end architectures, applied cryptography, cybersecurity tooling, and building clean, secure, high-reliability software systems**.
+I'm a systems and software engineer passionate about **resilient back-end architectures, applied AI, cybersecurity tooling, and building clean, secure, high-reliability software systems**.
 
-I'm a fourth-year **Computer Science** student at **Unity University** in Addis Ababa, Ethiopia, where I've built a strong foundation in systems programming, network architecture, database design, object-oriented engineering, and software security. Alongside my degree, I've completed specialized training in **Back-End Engineering (ALX Africa)**, **Data Science & AI (University of Tokyo GCI World)**, and **Cybersecurity (Cisco Networking Academy)**, while leading youth tech and civic innovation initiatives as Project Officer.
+I'm a fourth-year **Computer Science** student at **Unity University** in Addis Ababa, Ethiopia, where I've built a strong foundation in systems programming, network architecture, database design, object-oriented engineering, and software security. Alongside my degree, I've completed specialized training in **Back-End Engineering (ALX Africa)*, while leading youth tech and civic innovation initiatives as Project Officer at the **Rotaract Club of Debo**.
 
-Currently, I'm deepening my systems, security, and back-end engineering expertise with technologies such as **Python, FastAPI, Django, Node.js, PostgreSQL, and Supabase**, alongside **C++, C#, and applied cryptography (`Ed25519`, `RSA`, `ECC`, `SHA-256`)** for secure systems and threat-detection tooling.
+Currently, I'm deepening my systems, AI, and back-end engineering expertise with technologies such as **Python, FastAPI, Django, Node.js, PostgreSQL, and Supabase**, alongside **C++, C#, and AI/ML workflows** for intelligent systems, data pipelines, and threat-detection tooling.
 
 I'm particularly interested in:
 
 * Systems & Back-End Architecture (FastAPI, Django, Node.js)
-* Applied Cryptography & Tamper-Evident Logging (`Ed25519`, `RSA`, `ECC`, Hash Chaining)
+* Applied AI, Machine Learning & Intelligent Automation
 * Cybersecurity Engineering, Threat Detection & Network Defense
 * Database Systems & Secure API Design (PostgreSQL, Supabase, Firebase)
-* AI-Driven Security Automation & Data Pipelines
+* Data Science & Analytics Pipelines (NumPy, Pandas, Matplotlib)
 * Clean, Maintainable, and Production-Grade Systems Code
 
 ---
@@ -31,7 +31,7 @@ I'm particularly interested in:
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-**Frameworks, Security, Databases & Tools**  
+**Frameworks, AI, Databases & Tools**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -47,7 +47,7 @@ I'm particularly interested in:
 
 ## Featured Projects & Repositories
 
-* **Signed Audit Log Chain (`signed_audit_log`)** — Tamper-evident audit logging engine built in Python combining SHA-256 hash chaining, Ed25519 digital signatures, PEM public-key export, JSON persistence, and automated unit tests.
 * **SentinelInbox** — AI-powered email security and phishing analysis system integrating the Gmail API, Supabase, and DeepSeek R1 for automated threat triage.
-* **Ultra-Secure (`Ultra-Secure`)** — Modular cryptographic and security utility suite designed for hardened authentication and data integrity workflows.
+* **Signed Audit Log Chain (`signed_audit_log`)** — Integrity-focused audit logging engine built in Python with hash chaining, digital signatures, JSON persistence, and automated unit tests.
+* **Ultra-Secure (`Ultra-Secure`)** — Modular security utility suite designed for hardened authentication and data integrity workflows.
 * **Back-End Engineering Labs (`alx_be_python`)** — Production-structured Python services, RESTful APIs, relational data modeling, and automated test suites.
