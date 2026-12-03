@@ -1,4 +1,4 @@
-# Hi, I'm Sofoniyas (Zephan3s1116)
+# Hi, I'm justin (Zephan3s1116)
 
 Computer Science builder focused on **Python**, **cryptography & security tooling**, and **backend/full-stack systems**.
 
